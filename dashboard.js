@@ -78,3 +78,18 @@ function toggleSecurity() {
     securityStatus.style.color = securityActive ? "green" : "red";
 }
 
+
+const username = localStorage.getItem("userName");
+
+if(!username) {
+    // If no user stored, go back to login
+    window.location.href = "login.html";
+} else {
+    document.getElementById("welcomeText").textContent =
+        "Welcome, " + username + " 👋";
+}
+
+function logout() {
+    localStorage.removeItem("userName");
+    window.location.href = "login.html";
+}

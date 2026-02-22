@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Smart Home Dashboard</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
 </head>
 <body>
    
@@ -11,12 +11,16 @@
      <div class="headerContainer">
         <div class="logo"><img src="image/Plan de travail 12 copie 3-100.jpg" width="80px" alt=""></div>
          <span class="title">CEA <br>TECH FUSION BOOTCAMP 1.0</span>
-        
+         <nav>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+        </nav>
      </div>
      </header>
 
 
     <div class="main">
+           <h3 id="welcomeText"></h3>
+           
         <h1>Home Control Panel</h1>
 
         <div class="cards">
@@ -56,6 +60,6 @@
         </div>
     </div>
 
-<script src="script.js"></script>
+<script src="dashboard.js"></script>
 </body>
 </html>
