@@ -152,3 +152,9 @@ nav button:hover {
     border-radius: 40px;
     transform: scale(1.1);
 }
+
+#welcomeText{
+   display: flex;
+   justify-content: center;
+   font-size: 2.4em;
+}

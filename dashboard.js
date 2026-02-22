@@ -86,7 +86,7 @@ if(!username) {
     window.location.href = "login.html";
 } else {
     document.getElementById("welcomeText").textContent =
-        "Welcome, " + username + " 👋";
+        "Welcome,   " + username ;
 }
 
 function logout() {
